@@ -1,1 +1,3 @@
 To build a braille generator 
+ 
+# 3.1 QUESTIONS AND ANSWERS:
