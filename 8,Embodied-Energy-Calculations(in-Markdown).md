@@ -1,4 +1,4 @@
-Primary materials
+**Primary materials**
 
 | Item            | Length(m) | Width(m) | Thickness(m) | Volume(m^3)     | Weight(kg)   | Qty | Total | Unit embodied energy | Total embodied energy |
 |-----------------|-----------|----------|--------------|-----------------|---------------|-----|-------|---------------------|----------------------|
@@ -23,20 +23,20 @@ Primary materials
 |                |           |          |              |                 |               |     |       |                     | 1539.70524           |
 |                |           |          |              |                 |               |     |       |                     |                      |
 
-Alternative materials
+**Alternative materials**
 
 | Length(m) | Width(m) | Thickness(m) | Weight(kg) | Volume(m^3)     | Unit energy(MJ) | Alternate materials | Previous material | Reduction |
 |-----------|----------|--------------|------------|-----------------|-----------------|---------------------|-------------------|-----------|
-|           | 0.004    | 0.002416     |            | 24              | Stainless steel | Nut and bolts      | 15.68             |           |
-| 15        | 0.005    | 0.002        |            | 24              | Stainless steel | Nut                | 28.23             |           |
-|           | 0.005    | 0.012        |            | 24              | Stainless steel | Nut and bolts      | 15.68             |           |
-| 100       | 0.006    | 0.00175      |            | 24              | Stainless steel | Nut                | 28.23             |           |
-|           | 0.004    | 0.003083     |            | 24              | Stainless steel | nut and bolts      | 15.68             |           |
-| 50        | 0.004    | 0.0007       |            | 24              | Stainless steel | nut                | 28.23             |           |
-|           | 0.003    | 0.00166      |            | 24              | Stainless steel | nut and bolts      | 15.68             |           |
-| 20        | 0.002    | 0.002        |            | 24              | Stainless steel | Nut and bolts      | 15.68             |           |
-| 20        | 0.002    | 0.0002       |            | 24              | Stainless steel | Nut                | 28.23             |           |
-|           | 0.005    |              |            | 24              | Stainless steel | Lclamp             | 15.68             |           |
+|           | 0.004    | 0.002416     |            |              | 24 |   STAINLESS STEEL    |    Nut and bolts         |  15.68    |
+| 15        | 0.005    | 0.002        |            |              | 24 |       STAINLESS STEEL           |      Nut         | 28.23            |
+|           | 0.005    | 0.012        |            |               | 24 |  STAINLESS STEEL      |   Nut and bolts            |     15.68       |
+| 100       | 0.006    | 0.00175      |            |              | 24 |   STAINLESS STEEL              |   Nut            |   28.23          |
+|           | 0.004    | 0.003083     |            |              | 24 |   STAINLESS STEEL    |   Nut and bolts           |  15.68          |
+| 50        | 0.004    | 0.0007       |            |               | 24 |   STAINLESS STEEL               | Nut             |   28.23         |
+|           | 0.003    | 0.00166      |            |              | 24 |    STAINLESS STEEL    |    Nut and bolts          |    15.68        |
+| 20        | 0.002    | 0.002        |            |              | 24 |  STAINLESS STEEL    |    Nut and bolts           | 15.68           |
+| 20        | 0.002    | 0.0002       |            |              | 24 |   STAINLESS STEEL             | Nut             |   28.23        |
+|           | 0.005    |              |            |             | 24 |     STAINLESS STEEL        |  Lclamp            |  15.68          |
 |           |          |              | 0.4536     | 0.000378        | 34              | Recycled aluminum  | Nylon sleeve      | 29.44     |           |
 | 50        | 0.18     | 0.005        | 0.4536     | 0.000378        | 34              | Stainless steel    | Bolts             | 35.29     |           |
 |           |          |              | 0.12       | 1*10^-5         | 34              | Recycled plastic   | Acrylic sheet     | 29.05     |           |
@@ -45,4 +45,4 @@ Alternative materials
 |           |          |              | 0.0016     | 1.413*10^-6     | 53              | Recycled aluminum  | Nylon rod         | 35.81     |           |
 |           |          |              | 0.0104     | 0.0000086       | 34              | Recycled plastic   | Acrylic sheet     | 29.05     |           |
 |           |          |              | 0.001      |                 | 34              | Recycled plastic   | Acrylic sheet     | 29.05     |           |
-|           |          |              |            |                 |                 |                     | 435.44            |           |
+|           |          |              |            |                 |                 |                     |         |     435.44       |
