@@ -41,4 +41,8 @@ Alternative materials
 | 50        | 0.18     | 0.005        | 0.4536     | 0.000378        | 34              | Stainless steel    | Bolts             | 35.29     |           |
 |           |          |              | 0.12       | 1*10^-5         | 34              | Recycled plastic   | Acrylic sheet     | 29.05     |           |
 | 0.42      | 0.61     | 0.005        | 0.1116     | 0.0018          | 10              | Corkboard          | Foam sheet        | 11.7      |           |
-|
+| 0.61      | 0.04     | 0.005        | 0.12       | 1*10^-5         | 34              | Recycled plastic   | Acrylic sheet     | 29.05     |           |
+|           |          |              | 0.0016     | 1.413*10^-6     | 53              | Recycled aluminum  | Nylon rod         | 35.81     |           |
+|           |          |              | 0.0104     | 0.0000086       | 34              | Recycled plastic   | Acrylic sheet     | 29.05     |           |
+|           |          |              | 0.001      |                 | 34              | Recycled plastic   | Acrylic sheet     | 29.05     |           |
+|           |          |              |            |                 |                 |                     | 435.44            |           |
